@@ -1,7 +1,3 @@
-# Akiomi Kamakura
+I build open-source tools and libraries, mostly in Rust. I also make apps for [Nostr](https://nostr.com), an open protocol for decentralized social networks.
 
-Software developer and bird lover based in Japan.
-
-Interested in open source, Rust, terminal user interfaces, and decentralized protocols.
-
-[Website](https://0m1.io)
+[Website](https://0m1.io/en/)
